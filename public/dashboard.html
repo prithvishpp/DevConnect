@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>DevConnect — Community</title><link rel="stylesheet" href="/style.css"></head>
+<body class="app-page">
+  <header class="app-topbar">
+    <a class="brand" href="/dashboard"><span class="brand-mark">D</span> devconnect</a>
+    <div class="top-search"><span>⌕</span><input id="searchInput" placeholder="Search developers or skills..."><div id="searchResults" class="search-results hidden"></div></div>
+    <div class="top-user"><span id="topInitial" class="user-avatar">D</span><span id="topName">Developer</span><button id="logoutBtn" class="text-btn">Log out ↗</button></div>
+  </header>
+  <div class="app-layout">
+    <aside class="sidebar">
+      <div class="side-label">WORKSPACE</div>
+      <button class="side-link active" data-view="feed"><span>◫</span> Home feed</button>
+      <button class="side-link" data-view="projects"><span>⌘</span> Explore projects</button>
+      <button class="side-link" data-view="people"><span>◎</span> Discover people</button>
+      <button class="side-link" data-view="profile"><span>◉</span> My profile</button>
+      <div class="sidebar-bottom"><div class="side-label">YOUR SPACE</div><div class="side-tip"><b>Have something to share?</b><p>Show the community what you're working on.</p><button id="sidebarPost" class="btn btn-dark full">Create a post +</button></div><small>DEVCONNECT · 2026</small></div>
+    </aside>
+    <main class="main-content">
+      <div class="welcome-row"><div><div class="eyebrow">COMMUNITY / <span id="todayLabel">TODAY</span></div><h1 id="pageTitle">Your developer feed</h1><p id="pageDescription">Fresh ideas and updates from your community.</p></div><button id="newPostBtn" class="btn btn-primary">＋ Create post</button></div>
+      <section id="statsRow" class="stats-grid">
+        <article class="stat-card"><span>YOUR PROJECTS</span><strong id="statProjects">0</strong><small>Things you've built</small></article>
+        <article class="stat-card"><span>POSTS SHARED</span><strong id="statPosts">0</strong><small>Ideas in the community</small></article>
+        <article class="stat-card"><span>CONNECTIONS</span><strong id="statConnections">0</strong><small>People you're following</small></article>
+      </section>
+      <section id="composer" class="composer-card hidden"><div class="section-head"><div><h3>Share an update</h3><p>What are you building or thinking about?</p></div><button id="closeComposer" class="icon-btn">×</button></div><textarea id="postContent" maxlength="3000" placeholder="Share an idea, ask a question, or tell us what you're working on..."></textarea><div class="composer-bottom"><input id="postTags" placeholder="Add tags, separated by commas (e.g. typescript, webdev)"><button id="publishBtn" class="btn btn-primary">Publish post →</button></div></section>
+      <section id="feedView" class="content-view"><div class="section-head feed-heading"><div><h2>Community feed</h2><p>Conversations from developers like you.</p></div><span class="live-pill"><i></i> LIVE COMMUNITY</span></div><div id="feedList" class="feed-list"><div class="loading">Loading your community...</div></div></section>
+      <section id="projectsView" class="content-view hidden"><div class="section-head"><div><h2>Explore projects</h2><p>Discover what the community is creating.</p></div><button id="newProjectBtn" class="btn btn-primary">＋ Add project</button></div><div id="projectsList" class="project-grid"></div><div id="projectForm" class="composer-card hidden"><div class="section-head"><h3>Add your project</h3><button id="closeProject" class="icon-btn">×</button></div><form id="projectFormElement" class="project-form"><input id="projectTitle" placeholder="Project name" required><textarea id="projectDescription" placeholder="What does it do?"></textarea><input id="projectTech" placeholder="Tech stack (comma separated)"><input id="projectRepo" placeholder="Repository URL (optional)"><input id="projectLive" placeholder="Live demo URL (optional)"><button class="btn btn-primary">Save project →</button></form></div></section>
+      <section id="peopleView" class="content-view hidden"><div class="section-head"><div><h2>Find your people</h2><p>Discover developers and potential collaborators.</p></div></div><div id="peopleList" class="people-grid"></div></section>
+      <section id="profileView" class="content-view hidden"><div id="profileContent"></div></section>
+    </main>
+    <aside class="right-rail"><div class="rail-card profile-mini"><div class="rail-cover"></div><div id="railInitial" class="rail-avatar">D</div><h3 id="railName">Developer</h3><p id="railBio">Your developer journey starts here.</p><div class="rail-stats"><span><b id="railFollowers">0</b> followers</span><span><b id="railFollowing">0</b> following</span></div><button class="btn btn-outline full" data-view="profile">View profile</button></div><div class="rail-card"><div class="section-head"><h3>People to know</h3><span class="muted">FOR YOU</span></div><div id="suggestedList" class="suggested-list"><p class="muted">Finding developers...</p></div><button class="rail-link" data-view="people">Discover more →</button></div><div class="rail-quote">“Great things are never done by one person. They're done by a team of people.”<small>— Steve Jobs</small></div></aside>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script src="/config.js"></script><script src="/js/app.js"></script>
+</body></html>

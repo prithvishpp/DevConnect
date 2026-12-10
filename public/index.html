@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DevConnect — a community for developers to share ideas and projects.">
+  <title>DevConnect — Find your developer community</title><link rel="stylesheet" href="/style.css">
+</head>
+<body class="auth-page">
+  <nav class="topbar"><a class="brand" href="/"><span class="brand-mark">D</span> devconnect</a><span class="nav-note">A community built for builders</span></nav>
+  <main class="auth-shell">
+    <section class="auth-copy">
+      <div class="eyebrow"><span class="pulse"></span> YOUR PEOPLE. YOUR NEXT BIG IDEA.</div>
+      <h1>Build in public.<br><span>Grow together.</span></h1>
+      <p>Meet developers, share what you're building, and find your next collaboration — all in one place.</p>
+      <div class="mini-social">
+        <div class="avatar-stack"><i>JD</i><i>AK</i><i>SM</i><i>+</i></div>
+        <span><b>Connect with makers</b><small>Ideas move faster together.</small></span>
+      </div>
+      <div class="feature-pills"><span>✦ Share projects</span><span>↗ Find collaborators</span><span>◎ Learn together</span></div>
+    </section>
+    <section class="auth-card">
+      <div class="auth-tabs"><button class="tab active" id="loginTab">Log in</button><button class="tab" id="registerTab">Create account</button></div>
+      <div class="card-heading"><h2 id="formTitle">Welcome back</h2><p id="formSubtitle">Pick up where you left off.</p></div>
+      <form id="authForm">
+        <label id="nameWrap" class="hidden">Full name<input id="name" type="text" placeholder="Your name" autocomplete="name"></label>
+        <label>Email address<input id="email" type="email" placeholder="you@example.com" required autocomplete="email"></label>
+        <label>Password<input id="password" type="password" placeholder="At least 8 characters" required minlength="8" autocomplete="current-password"></label>
+        <button class="btn btn-primary full" id="submitBtn" type="submit">Log in <span>→</span></button>
+        <p class="form-message" id="message" role="status"></p>
+      </form>
+      <p class="terms">By continuing, you agree to keep this community kind, curious and constructive.</p>
+    </section>
+  </main>
+  <footer class="auth-footer">© 2026 DevConnect <span>Made for the curious.</span></footer>
+  <script src="/config.js"></script><script src="/js/auth.js"></script>
+</body></html>

@@ -1,0 +1,28 @@
+{
+  "name": "devconnect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A developer community platform built with Bun, TypeScript, Express and MongoDB Atlas",
+  "scripts": {
+    "start": "bun run build && bun server.ts",
+    "dev": "bun run build && bun --watch server.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "bun build ./client/auth.ts --outfile ./public/js/auth.js --target browser && bun build ./client/app.ts --outfile ./public/js/app.js --target browser"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/express": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.7",
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.3",
+    "@types/bun": "latest",
+    "@types/cors": "^2.8.17"
+  }
+}
